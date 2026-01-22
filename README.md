@@ -15,8 +15,7 @@ php artisan migrate --seed
 php artisan queue:work
 php artisan serve
 
-
-Authentication Flow
+1️⃣ Authentication Flow
 
 User
 
